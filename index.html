@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ประวัติส่วนตัว | My Profile</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #89cff0, #b19cd9);
+        margin: 0;
+        padding: 30px 15px;
+        text-align: center;
+        color: #333;
+    }
+
+    /* กล่องหลัก */
+    .container {
+        max-width: 650px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    /* ส่วนหัวโปรไฟล์ */
+    .profile {
+        background: linear-gradient(135deg, #6a5acd, #00bfff);
+        color: white;
+        padding: 30px 15px;
+        border-radius: 15px;
+        margin-bottom: 25px;
+    }
+
+    .profile h1 {
+        margin: 15px 0;
+        font-size: 30px;
+    }
+
+    .profile p {
+        margin: 8px;
+    }
+
+    /* รูปโปรไฟล์ขนาดใหญ่ */
+    .avatar {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 20px;
+        border: 5px solid white;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        margin-bottom: 15px;
+    }
+
+    /* หัวข้อ */
+    h2 {
+        color: #6a5acd;
+        border-bottom: 3px solid #89cff0;
+        padding-bottom: 10px;
+        margin-top: 30px;
+    }
+
+    p {
+        line-height: 1.8;
+        font-size: 16px;
+    }
+
+    /* กล่องข้อมูล */
+    .info {
+        background: #f0f8ff;
+        padding: 15px;
+        border-radius: 12px;
+        margin: 10px 0;
+    }
+
+    /* กล่องติดต่อ */
+    .contact {
+        background: #eee8ff;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .contact p {
+        margin: 8px;
+    }
+
+    /* ส่วนท้าย */
+    footer {
+        margin-top: 25px;
+        color: #777;
+        font-size: 14px;
+    }
+
+    /* รองรับโทรศัพท์มือถือ */
+    @media (max-width: 480px) {
+        .container {
+            padding: 20px 15px;
+        }
+
+        .profile h1 {
+            font-size: 24px;
+        }
+
+        .avatar {
+            width: 220px;
+            height: 220px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ส่วนแนะนำตัว -->
+    <div class="profile">
+
+        <!-- รูปถ่ายของตัวเอง -->
+        <img src="S__59850758.jpg" class="avatar" alt="รูปประจำตัว">
+
+        <h1>นายนรภัทร นาลิดลาด</h1>
+        <p>ชื่อเล่น : เดียร์</p>
+        <p>นักเรียนชั้นมัธยมศึกษาปีที่ 4</p>
+        <p>ยินดีต้อนรับเข้าสู่เว็บไซต์ประวัติส่วนตัวของฉัน</p>
+
+    </div>
+
+    <!-- 1. ประวัติส่วนตัว -->
+    <h2>1. ประวัติส่วนตัว</h2>
+
+    <div class="info">
+        <p><b>ชื่อ-นามสกุล :</b> นายนรภัทร นาลิดลาด</p>
+        <p><b>ชื่อเล่น :</b> เดียร์</p>
+        <p><b>วันเกิด :</b> 13 กุมภาพันธ์ 2554</p>
+        <p><b>อายุ :</b> 15 ปี</p>
+        <p><b>เพศ :</b> ชาย</p>
+        <p><b>สัญชาติ :</b> ไทย</p>
+        <p><b>เชื้อชาติ :</b> ไทย</p>
+        <p><b>ศาสนา :</b> พุทธ</p>
+        <p><b>กรุ๊ปเลือด :</b> O</p>
+        <p><b>ที่อยู่ :</b> จังหวัดนนทบุรี ประเทศไทย</p>
+        <p><b>คติประจำใจ :</b><br>
+        ความพยายามอยู่ที่ไหน ความสำเร็จอยู่ที่นั่น</p>
+    </div>
+
+    <!-- 2. ประวัติการศึกษา -->
+    <h2>2. ประวัติการศึกษา</h2>
+
+    <div class="info">
+        <p>ระดับประถมศึกษา</p>
+        <p>โรงเรียนกุมุทมาส</p>
+        <p>ระดับมัธยมศึกษา</p>
+        <p>โรงเรียนหอวังนนทบุรี</p>
+    </div>
+
+    <!-- 3. ความสามารถพิเศษ -->
+    <h2>3. ความสามารถพิเศษ</h2>
+
+    <div class="info">
+        <p>ชอบเที่ยว</p>
+    </div>
+
+    <!-- 4. งานอดิเรก -->
+    <h2>4. งานอดิเรกและความสนใจ</h2>
+
+    <div class="info">
+        <p>เล่นรูบิค และสะสมการ์ดฟุตบอล</p>
+    </div>
+
+    <!-- 5. เป้าหมายในอนาคต -->
+    <h2>5. เป้าหมายในอนาคต</h2>
+
+    <div class="info">
+        <p>สอบติดนักเรียนเตรียมทหาร</p>
+    </div>
+
+    <!-- 6. ช่องทางการติดต่อ -->
+    <h2>6. ช่องทางการติดต่อ</h2>
+
+    <div class="contact">
+        <p><b>Facebook :</b> Norraphat</p>
+        <p><b>Instagram :</b> Nrp</p>
+        <p><b>Email :</b> Nrrp@email.com</p>
+        <p><b>โทรศัพท์ :</b> 08X-XXX-XXXX</p>
+    </div>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer>
+        <p>© 2026 My Profile</p>
+        <p>จัดทำโดย นายนรภัทร นาลิดลาด</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
